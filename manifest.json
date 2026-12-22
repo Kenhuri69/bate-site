@@ -1,10 +1,10 @@
 {
-  "version": "v0.7.0",
-  "url": "https://github.com/Kenhuri69/bate-site/releases/download/v0.7.0/assets.pck",
-  "sha256": "d6b23f0e5eaacbf7b7c9d8532b111168666f665bd431e65df9bf87aa9ffb0dd5",
+  "version": "v0.7.1",
+  "url": "https://github.com/Kenhuri69/bate-site/releases/download/v0.7.1/assets.pck",
+  "sha256": "093d7eeb89088908d30aa8e35df86ecd2bab7fe9329305432e9b1bfeb267f15c",
   "lite": {
-    "url": "https://github.com/Kenhuri69/bate-site/releases/download/v0.7.0/assets-lite.pck",
-    "sha256": "76a7e3c08d2eaef26711fc76fc9b3979d204d21226e8b6b59dca8b94e64d20f3"
+    "url": "https://github.com/Kenhuri69/bate-site/releases/download/v0.7.1/assets-lite.pck",
+    "sha256": "3732f639729cbe770382e605a96ed10ae2c4f7104d57be42803ae3171c6c9f5f"
   },
   "voices": {
     "url": "https://github.com/Kenhuri69/bate-site/releases/download/v0.6.0/voices.pck",
