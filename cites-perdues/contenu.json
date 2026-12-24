@@ -1,6 +1,6 @@
 {
  "version": "contenu-1.0",
- "edition": 1,
+ "edition": 2,
  "fichiers": {
   "audio/musique/jardins.m4a": {
    "f": "353e5d467270-jardins.m4a",
@@ -273,9 +273,9 @@
    "paquet": "acte3"
   },
   "illustrations/ill_fin_chapitre5.webp": {
-   "f": "ef87af2db660-ill_fin_chapitre5.webp",
-   "octets": 85482,
-   "sha": "ef87af2db6603079fb99c374f84654e2176fea3612b5c4138009bff92f3debfc",
+   "f": "42b12fb7738a-ill_fin_chapitre5.webp",
+   "octets": 97568,
+   "sha": "42b12fb7738aa91a99ce621ef13ac9b769cf06c873b8a6ff7b147bce70856ca9",
    "paquet": "acte4"
   },
   "illustrations/ill_voliere_matin.webp": {
