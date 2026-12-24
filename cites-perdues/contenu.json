@@ -1,0 +1,318 @@
+{
+ "version": "contenu-1.0",
+ "edition": 1,
+ "fichiers": {
+  "audio/musique/jardins.m4a": {
+   "f": "353e5d467270-jardins.m4a",
+   "octets": 939656,
+   "sha": "353e5d467270c427b1cae7841f384a29d43d98f7811482366413afaa30852bd2",
+   "paquet": "acte2"
+  },
+  "audio/musique/etude.m4a": {
+   "f": "9e0333e140ec-etude.m4a",
+   "octets": 1012473,
+   "sha": "9e0333e140ecacb2fcc2b1eaa21876c82ba5a3d8a8696a47e209abade342bc85",
+   "paquet": "acte2"
+  },
+  "audio/musique/secret.m4a": {
+   "f": "052c517275e5-secret.m4a",
+   "octets": 1039568,
+   "sha": "052c517275e5a320a2ea63c83b216b0b5ed4dac7de81779c2c8cd2de0b6a858e",
+   "paquet": "acte2"
+  },
+  "audio/musique/epreuve.m4a": {
+   "f": "310cf09632b9-epreuve.m4a",
+   "octets": 858025,
+   "sha": "310cf09632b9e5c8a16f4ad2b3d9ed96846b33b03e9e788e0dd3b210e74d7174",
+   "paquet": "acte2"
+  },
+  "audio/musique/detection.m4a": {
+   "f": "cc00944a6531-detection.m4a",
+   "octets": 694841,
+   "sha": "cc00944a65311fb73743bc892aaf7b39bb1f1493c988f7ed5a8e168fef238a54",
+   "paquet": "acte2"
+  },
+  "audio/chansons/cites_de_lumiere.m4a": {
+   "f": "d3ae33c6194e-cites_de_lumiere.m4a",
+   "octets": 1445265,
+   "sha": "d3ae33c6194edae0ad3866c52b7eecd6b00b4439168caf8f45587380bccd4dd5",
+   "paquet": "acte2"
+  },
+  "audio/chansons/quatorze_fenetres.m4a": {
+   "f": "d4fbb51b59bc-quatorze_fenetres.m4a",
+   "octets": 1320934,
+   "sha": "d4fbb51b59bcee3033eb1595ddf8012e87ac7d13b0e31716457b3ecefa9605c1",
+   "paquet": "acte2"
+  },
+  "audio/ambiance/amb_rue.ogg": {
+   "f": "04da223649cc-amb_rue.ogg",
+   "octets": 629216,
+   "sha": "04da223649cc0c240ab74472fee180d932175a8157b30330dc0d29f295e53c44",
+   "paquet": "acte2"
+  },
+  "audio/ambiance/amb_souterrain.ogg": {
+   "f": "1314c8a03dff-amb_souterrain.ogg",
+   "octets": 689553,
+   "sha": "1314c8a03dff3d1951d5250dfdaec9c6e92384af851e65f99fcd83e5be1f243d",
+   "paquet": "acte2"
+  },
+  "illustrations/ill_fin_chapitre2.webp": {
+   "f": "cbe78c5bf65e-ill_fin_chapitre2.webp",
+   "octets": 42104,
+   "sha": "cbe78c5bf65e5e3a884b26291a4a2c423b4a8b0eafe0b05d68ffa5b8cac9f243",
+   "paquet": "acte2"
+  },
+  "illustrations/ill_fin_chapitre3.webp": {
+   "f": "0c24cb43f16a-ill_fin_chapitre3.webp",
+   "octets": 35878,
+   "sha": "0c24cb43f16a92a375f6222d8b4746a56450fff67fb76d7d71ebd4b156063ebf",
+   "paquet": "acte2"
+  },
+  "illustrations/ill_porte_buee.webp": {
+   "f": "5c094eddbadf-ill_porte_buee.webp",
+   "octets": 49150,
+   "sha": "5c094eddbadfec222a24573e6a032956e90320feac77d20942ccaf55969c06fc",
+   "paquet": "acte2"
+  },
+  "illustrations/ill_maison_vide.webp": {
+   "f": "1b881919d432-ill_maison_vide.webp",
+   "octets": 53612,
+   "sha": "1b881919d432d7203c8cdd9a483006550eb8228c42d975b80e8c3de724cdd881",
+   "paquet": "acte2"
+  },
+  "illustrations/ill_clos_puits.webp": {
+   "f": "f00e576b1364-ill_clos_puits.webp",
+   "octets": 59414,
+   "sha": "f00e576b13645b64706ed07afe0c649452e49e5cf08a84958175792234ecd3f4",
+   "paquet": "acte2"
+  },
+  "illustrations/ill_fond_puits.webp": {
+   "f": "e458dc76ed65-ill_fond_puits.webp",
+   "octets": 57198,
+   "sha": "e458dc76ed65ead5234a500ab3457e63aad30fa4f6c62c804c4139d2c7341a1c",
+   "paquet": "acte2"
+  },
+  "illustrations/ill_galeries.webp": {
+   "f": "d3a51a70848f-ill_galeries.webp",
+   "octets": 64168,
+   "sha": "d3a51a70848fba10881e7ea7cdbf9be627d9a3d1fd488edbc23b417b21eaf864",
+   "paquet": "acte2"
+  },
+  "illustrations/ill_rue_mysterium.webp": {
+   "f": "26c4e971d084-ill_rue_mysterium.webp",
+   "octets": 49746,
+   "sha": "26c4e971d08473afd3fc3d1e5bf3835ea7f77953051de42b9a746c5e4f0cf481",
+   "paquet": "acte2"
+  },
+  "illustrations/ill_slurp_et_burp.webp": {
+   "f": "e095c11e2ee0-ill_slurp_et_burp.webp",
+   "octets": 95414,
+   "sha": "e095c11e2ee016020c2334cbfa177f220fcd8e713850726ee78db4ad913db562",
+   "paquet": "acte2"
+  },
+  "illustrations/ill_pepiniere.webp": {
+   "f": "9942e54a2ce9-ill_pepiniere.webp",
+   "octets": 77092,
+   "sha": "9942e54a2ce9e7df397e53b86c039f83682e11de00a45829d1b898f8365199f5",
+   "paquet": "acte2"
+  },
+  "illustrations/ill_verger.webp": {
+   "f": "5bd2d946c374-ill_verger.webp",
+   "octets": 102890,
+   "sha": "5bd2d946c3744b12e2f1a41230cb0b5ded862f81497940df27bc275dd15f6d58",
+   "paquet": "acte2"
+  },
+  "illustrations/ill_tour_perchoirs.webp": {
+   "f": "c05fd3f080cd-ill_tour_perchoirs.webp",
+   "octets": 72618,
+   "sha": "c05fd3f080cd10d31ce306842f21c23a8a034ade33b48e20dfc5e1dc77461974",
+   "paquet": "acte2"
+  },
+  "illustrations/ill_havenfield_nuit.webp": {
+   "f": "bc2d4bced479-ill_havenfield_nuit.webp",
+   "octets": 46840,
+   "sha": "bc2d4bced479f0e6721a2d61f6fab7915f8a1f7c6b1667f74dc050a613773567",
+   "paquet": "acte2"
+  },
+  "audio/musique/bois.m4a": {
+   "f": "3267fa9a4a5d-bois.m4a",
+   "octets": 982716,
+   "sha": "3267fa9a4a5df507a37e655c71a305e179225c71c0472d23c8fb0f3f69e83922",
+   "paquet": "acte3"
+  },
+  "audio/musique/sauvage.m4a": {
+   "f": "a80c4f8e1cda-sauvage.m4a",
+   "octets": 293352,
+   "sha": "a80c4f8e1cda2a94dd248322fa0f14069d24b83b707ea4463c2455a14e07094e",
+   "paquet": "acte3"
+  },
+  "audio/musique/meute.m4a": {
+   "f": "8107dd678337-meute.m4a",
+   "octets": 298505,
+   "sha": "8107dd6783375251382f327fd0c778abd0b7b83732a18be07da3370eba247879",
+   "paquet": "acte3"
+  },
+  "audio/musique/gardienne.m4a": {
+   "f": "a96062b4b27b-gardienne.m4a",
+   "octets": 340809,
+   "sha": "a96062b4b27bea764aad4bcfa9c1407ae8889857d15723762c645241da5a379e",
+   "paquet": "acte3"
+  },
+  "audio/chansons/les_arbres_se_souviennent.m4a": {
+   "f": "716e921db954-les_arbres_se_souviennent.m4a",
+   "octets": 2130951,
+   "sha": "716e921db954b26be3b434ed211708b1f5f83d1fb70fadc12057a6ead8a4278a",
+   "paquet": "acte3"
+  },
+  "audio/chansons/quarante_deux_marches.m4a": {
+   "f": "991f67a735c6-quarante_deux_marches.m4a",
+   "octets": 1130744,
+   "sha": "991f67a735c6a6eb7e08a99b2a35ead8a813bec5610e210f4ad71d03cf768d60",
+   "paquet": "acte3"
+  },
+  "audio/ambiance/amb_bois.ogg": {
+   "f": "8ae5acca238b-amb_bois.ogg",
+   "octets": 617595,
+   "sha": "8ae5acca238b465f212a0ca73364c70ec8ddf02f5dd40c69230ef8d94633c5e4",
+   "paquet": "acte3"
+  },
+  "audio/ambiance/amb_marais.ogg": {
+   "f": "a1395a65db7e-amb_marais.ogg",
+   "octets": 674691,
+   "sha": "a1395a65db7ec64871303cc04379e1ebcb712015e5cea265b3c03515ffdcb4e9",
+   "paquet": "acte3"
+  },
+  "audio/ambiance/amb_greve.ogg": {
+   "f": "3d716dd6eb04-amb_greve.ogg",
+   "octets": 660619,
+   "sha": "3d716dd6eb04551b6d1b8a71c8f09122826501c6358076c2fa47833cafb9a86a",
+   "paquet": "acte3"
+  },
+  "audio/ambiance/amb_grotte_echos.ogg": {
+   "f": "6db668d00906-amb_grotte_echos.ogg",
+   "octets": 673257,
+   "sha": "6db668d009067cf5dec499add38f8336a29dd12d0ea453e635bc8f083d8eab97",
+   "paquet": "acte3"
+  },
+  "audio/ambiance/amb_atlantide.ogg": {
+   "f": "cb0f29b56f55-amb_atlantide.ogg",
+   "octets": 564076,
+   "sha": "cb0f29b56f5530e249a19ffdd5fec5b6a1b3f315c43f55d3cb8bf4c26f4f6913",
+   "paquet": "acte3"
+  },
+  "audio/ambiance/amb_eternalia.ogg": {
+   "f": "7059a632afd4-amb_eternalia.ogg",
+   "octets": 661707,
+   "sha": "7059a632afd458f883cec4c39451eea725214d41f53593bda304b9c1f1f9e95a",
+   "paquet": "acte3"
+  },
+  "illustrations/ill_bois.webp": {
+   "f": "184591a5d444-ill_bois.webp",
+   "octets": 109794,
+   "sha": "184591a5d4449ebf6873348cd75fd0de3b8f67b64e1a86e625721936d9d8c055",
+   "paquet": "acte3"
+  },
+  "illustrations/ill_chemin_creux.webp": {
+   "f": "04f1f32e2d2c-ill_chemin_creux.webp",
+   "octets": 65912,
+   "sha": "04f1f32e2d2ca492d1f2d1c732b6d5eecb837f7cb38787349c7db8becbac47a6",
+   "paquet": "acte3"
+  },
+  "illustrations/ill_lande.webp": {
+   "f": "20c52505dc3b-ill_lande.webp",
+   "octets": 97002,
+   "sha": "20c52505dc3b910baa86401ad3e5f051cb5b47a968e89ac6400549f4f16a2338",
+   "paquet": "acte3"
+  },
+  "illustrations/ill_marais.webp": {
+   "f": "fa4d1b1b9b6b-ill_marais.webp",
+   "octets": 58150,
+   "sha": "fa4d1b1b9b6b88cb5a4484c77856c8dc8331fbdb662d42753b1fa6b86d2f95c5",
+   "paquet": "acte3"
+  },
+  "illustrations/ill_greve.webp": {
+   "f": "3106f6c9f01c-ill_greve.webp",
+   "octets": 58816,
+   "sha": "3106f6c9f01c177d67fe2cd4acc1e4700eb05dfb76a26af74c0cbec83203f997",
+   "paquet": "acte3"
+  },
+  "illustrations/ill_grotte_echos.webp": {
+   "f": "bc8b19b93625-ill_grotte_echos.webp",
+   "octets": 46130,
+   "sha": "bc8b19b936255aeac2a2f1d3258c8544a01266482f5ffbb30d99cb1ab3b0d027",
+   "paquet": "acte3"
+  },
+  "illustrations/ill_atlantide.webp": {
+   "f": "b2dcf773933c-ill_atlantide.webp",
+   "octets": 71578,
+   "sha": "b2dcf773933c484f3c342dd2d4a4a0e95c8ed966c8bf2003650cee442a663fe7",
+   "paquet": "acte3"
+  },
+  "illustrations/ill_eternalia.webp": {
+   "f": "10adcff7dc55-ill_eternalia.webp",
+   "octets": 86642,
+   "sha": "10adcff7dc5529721f49a683ce8a47dbd8fcd10386c0c814ecd01a9de433ab13",
+   "paquet": "acte3"
+  },
+  "illustrations/ill_pre_aux_noms.webp": {
+   "f": "6a3c1179d592-ill_pre_aux_noms.webp",
+   "octets": 81630,
+   "sha": "6a3c1179d592560d70564b84aa842d1aa66c294c5e58fbd68d4a94a9ca9b82d8",
+   "paquet": "acte3"
+  },
+  "illustrations/ill_voliere.webp": {
+   "f": "f2f9175879d2-ill_voliere.webp",
+   "octets": 34834,
+   "sha": "f2f9175879d251da61ad4d4d830c651d3cef57a1c52b8e24ae0930e3b0560a33",
+   "paquet": "acte3"
+  },
+  "illustrations/ill_fin_chapitre4.webp": {
+   "f": "75b2c53a56c2-ill_fin_chapitre4.webp",
+   "octets": 71170,
+   "sha": "75b2c53a56c224bd38a51993c07424728c4753bb4c8a4e360d0b5689979cb56c",
+   "paquet": "acte3"
+  },
+  "illustrations/ill_fin_chapitre5.webp": {
+   "f": "ef87af2db660-ill_fin_chapitre5.webp",
+   "octets": 85482,
+   "sha": "ef87af2db6603079fb99c374f84654e2176fea3612b5c4138009bff92f3debfc",
+   "paquet": "acte4"
+  },
+  "illustrations/ill_voliere_matin.webp": {
+   "f": "dcc4cfe0d286-ill_voliere_matin.webp",
+   "octets": 68768,
+   "sha": "dcc4cfe0d286cad8c228971119fa4881b83005e9b53e32f6b9259221b3229377",
+   "paquet": "acte4"
+  },
+  "illustrations/ill_neige_fin.webp": {
+   "f": "d072403632d4-ill_neige_fin.webp",
+   "octets": 46846,
+   "sha": "d072403632d4adca933bf2fcc1d8b69eeee068b2570e1948708c4ab6ccb43f5f",
+   "paquet": "acte4"
+  },
+  "illustrations/ill_fin_annee.webp": {
+   "f": "c55a847755ec-ill_fin_annee.webp",
+   "octets": 141116,
+   "sha": "c55a847755ecc284f7435ea9f54fdc999153b82c1f44f0909ac4cd1ced952ad2",
+   "paquet": "acte4"
+  },
+  "illustrations/ill_matin_neige.webp": {
+   "f": "da0ee36ced79-ill_matin_neige.webp",
+   "octets": 118856,
+   "sha": "da0ee36ced792b8c6cf95bca3ec0fb067be840a420bb4eb93ec3c33267ca1a21",
+   "paquet": "acte4"
+  },
+  "illustrations/ill_foxfire_neige.webp": {
+   "f": "f5aeef44dfa6-ill_foxfire_neige.webp",
+   "octets": 180470,
+   "sha": "f5aeef44dfa63a28c7b60c1af87187e305cb5cbfa1a243fa9993bc1605f8c587",
+   "paquet": "acte4"
+  },
+  "illustrations/ill_jardin_neige.webp": {
+   "f": "294a50751b3b-ill_jardin_neige.webp",
+   "octets": 125052,
+   "sha": "294a50751b3b677b8f3ada5aaaa40cf2dcf231279ee10b10ade77b7fc5e581af",
+   "paquet": "acte4"
+  }
+ }
+}
