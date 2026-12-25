@@ -1,6 +1,6 @@
 {
  "version": "contenu-1.0",
- "edition": 2,
+ "edition": 3,
  "fichiers": {
   "audio/musique/jardins.m4a": {
    "f": "353e5d467270-jardins.m4a",
@@ -297,9 +297,9 @@
    "paquet": "acte4"
   },
   "illustrations/ill_matin_neige.webp": {
-   "f": "da0ee36ced79-ill_matin_neige.webp",
-   "octets": 118856,
-   "sha": "da0ee36ced792b8c6cf95bca3ec0fb067be840a420bb4eb93ec3c33267ca1a21",
+   "f": "73eab6b9d75b-ill_matin_neige.webp",
+   "octets": 87424,
+   "sha": "73eab6b9d75bb72332abb25a9c6001ce81bb2701f412e65ef635e11b14731ba0",
    "paquet": "acte4"
   },
   "illustrations/ill_foxfire_neige.webp": {
@@ -312,6 +312,12 @@
    "f": "294a50751b3b-ill_jardin_neige.webp",
    "octets": 125052,
    "sha": "294a50751b3b677b8f3ada5aaaa40cf2dcf231279ee10b10ade77b7fc5e581af",
+   "paquet": "acte4"
+  },
+  "illustrations/ill_temple.webp": {
+   "f": "65c364b1d815-ill_temple.webp",
+   "octets": 72582,
+   "sha": "65c364b1d815303067ad7e1006848a47e967275e7d41809e554a17fd132b0be5",
    "paquet": "acte4"
   }
  }
