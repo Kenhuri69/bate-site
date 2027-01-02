@@ -1,0 +1,65 @@
+{
+  "v": 1,
+  "fichiers": {
+    "auberge.ogg": {
+      "octets": 1056416,
+      "sha256": "d472c0fa36a31fa4834924b61685c3700f947ec3ec281a55d141ce5e8eccba20"
+    },
+    "aurore.ogg": {
+      "octets": 523667,
+      "sha256": "5df98862a8de790dfca8f4205402050ccd54584f7051d13389c24f791a6e9a14"
+    },
+    "combat.ogg": {
+      "octets": 491543,
+      "sha256": "959dfc3642401aa3cc5219064c5a353b4e77014e2da0c17b5de0420a8404b316"
+    },
+    "depart.ogg": {
+      "octets": 563063,
+      "sha256": "aa00979deb5fb05c37dfcf9827d6794c1fe04e95f93a4796c23ee774c54c856e"
+    },
+    "deuil.ogg": {
+      "octets": 572383,
+      "sha256": "e2555e85d6c1ea3f6ad980e5383beebebd3153df238bb13c0f64800f1961fa98"
+    },
+    "eveil.ogg": {
+      "octets": 1124846,
+      "sha256": "b527556ecd3b878837f21edc5ffeb3d60685ead51b710c224635e2a87da16127"
+    },
+    "guilde.ogg": {
+      "octets": 1102975,
+      "sha256": "8b2cc76e9ed01cefd49baabb39e7c3e143e790212c0dea1b7c5c61d7d4f6a5d3"
+    },
+    "hiver.ogg": {
+      "octets": 564045,
+      "sha256": "2b1e192bc6745ab852773e3220f1a0357bd5bf9e35912dd03ae3023dbd08f30b"
+    },
+    "menace.ogg": {
+      "octets": 548025,
+      "sha256": "6ce06196340c5fc1cae5ede235e8b12505602f4b1bdfb0b4a72dfe9ba24b903c"
+    },
+    "montagne.ogg": {
+      "octets": 1001567,
+      "sha256": "1de064b0f52318046dbe48b549c2e1c71778cb6c0f89f39f8d1253f416940533"
+    },
+    "nuit.ogg": {
+      "octets": 496993,
+      "sha256": "5b9672d0ce9c33e4577ff83a9719657ad94c69439f322cc8d745f06add9ddb97"
+    },
+    "pluie.ogg": {
+      "octets": 500313,
+      "sha256": "d213fa05bddf2cb5cf542a951eb7700e74d6fd5abefc37b7562c6278a0aa7e27"
+    },
+    "saison.ogg": {
+      "octets": 1063710,
+      "sha256": "6fb69a902f2cf5713443a88c8687895175803ef5a560c14ec464d3e1274f8933"
+    },
+    "theme.ogg": {
+      "octets": 512673,
+      "sha256": "faf1da5de6c8fbf76934e87a0cac4a70c73bca766a2c1a617b4c17ee1b6dbeef"
+    },
+    "titre.ogg": {
+      "octets": 517695,
+      "sha256": "9e26e2b9822275e27a5d53f2f57f0effcc4a5980387bd39cbe32aed6b18107cd"
+    }
+  }
+}
